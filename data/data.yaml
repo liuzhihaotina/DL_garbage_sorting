@@ -1,0 +1,6 @@
+path: /home/tina/tina/ArmPiUltra-main/tmp/data
+train: ImageSets/train.txt
+val: ImageSets/val.txt
+names:
+  0: Marker
+nc: 1
